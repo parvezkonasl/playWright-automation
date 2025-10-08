@@ -1,0 +1,3 @@
+Using invalid credentials - Username: invalid, Password: password
+Login failed, error message is visible with correct text.
+Screenshot saved for test: TC-02: Failed Login with Invalid Credentials at screenshots/20251008_151248_TC_02_Failed_Login_with_Invalid_Credentials.png

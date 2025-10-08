@@ -1,0 +1,3 @@
+Using valid credentials - Username: Admin, Password: admin123
+Login successful, Dashboard header is visible with correct text.
+Screenshot saved for test: TC-01: Successful Login with Valid Credentials at screenshots/20251008_151238_TC_01_Successful_Login_with_Valid_Credentials.png
